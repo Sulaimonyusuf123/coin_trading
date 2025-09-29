@@ -5,7 +5,7 @@ const Footer = () => {
     <footer
       className="w-full relative overflow-hidden pt-16 pb-8"
       style={{
-        background: `linear-gradient(163.5deg, #020009ff 1.15%, #010109ff 18.57%, #000617 34.61%), linear-gradient(348.8deg, #05021aff 2.44%, #09092E 14.03%, #000617 30.32%, rgba(0, 6, 23, 0) 32.63%)`
+        // background: `linear-gradient(163.5deg, #020009ff 1.15%, #010109ff 18.57%, #000617 34.61%), linear-gradient(348.8deg, #05021aff 2.44%, #09092E 14.03%, #000617 30.32%, rgba(0, 6, 23, 0) 32.63%)`
       }}
     >
 

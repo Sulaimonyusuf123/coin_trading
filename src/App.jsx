@@ -11,7 +11,7 @@ export const App = () => {
     <div 
       className="w-full min-h-screen"
       style={{
-        background: `linear-gradient(163.5deg, #020009ff 1.15%, #010109ff 18.57%, #000617 34.61%), linear-gradient(348.8deg, #05021aff 2.44%, #09092E 14.03%, #000617 30.32%, rgba(0, 6, 23, 0) 32.63%)`
+        background: `linear-gradient(163.5deg, #11073aff 1.15%,  #0d0622ff 1.15%, #120738ff 1.15%), linear-gradient(348.8deg,  #140a35ff 1.15%, #170d3aff 1.15%, #120931ff 1.15%,  #0e072aff 1.15%)`
       }}
     >
       <Navbar/>

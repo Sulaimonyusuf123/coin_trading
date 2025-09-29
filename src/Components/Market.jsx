@@ -48,11 +48,10 @@ const MarketTrend = () => {
 
   return (
     <div className="text-white py-8 md:py-16 px-4" style={{
-      background: `linear-gradient(163.5deg, #020009ff 1.15%, #010109ff 18.57%, #000617 34.61%), linear-gradient(348.8deg, #05021aff 2.44%, #040418ff 14.03%, #000617 30.32%, rgba(0, 6, 23, 0) 32.63%)`
     }}>
       <div className="max-w-7xl mx-auto">
 
-        <div className="flex flex-col lg:flex-row items-start gap-8 mb-12 md:mb-16">
+        <div className="flex flex-col lg:flex-row items-start gap-8 mb-12 md:mb-16 px-0 md:px-8">
 
           <div className="w-full lg:w-[35%] lg:mt-8 text-center lg:text-left">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 md:mb-6">
@@ -111,7 +110,7 @@ const MarketTrend = () => {
                       </div>
                     </div>
                     <button className={`ml-3 px-4 py-1.5 rounded-full text-xs font-medium transition-colors ${index === 0 ? 'bg-purple-600 hover:bg-purple-700 text-white' :
-                        'border border-gray-600 hover:border-purple-500 text-gray-300 hover:text-white bg-transparent'
+                      'border border-gray-600 hover:border-purple-500 text-gray-300 hover:text-white bg-transparent'
                       }`}>
                       Buy
                     </button>
@@ -170,7 +169,7 @@ const MarketTrend = () => {
 
                     <div className="flex justify-center">
                       <button className={`px-5 py-1.5 rounded-full text-sm font-medium transition-colors ${index === 0 ? 'bg-purple-600 hover:bg-purple-700 text-white' :
-                          'border border-gray-600 hover:border-purple-500 text-gray-300 hover:text-white bg-transparent'
+                        'border border-gray-600 hover:border-purple-500 text-gray-300 hover:text-white bg-transparent'
                         }`}>
                         Buy
                       </button>
@@ -250,39 +249,66 @@ const MarketTrend = () => {
 
         <div className="mb-12 md:mb-16">
 
-          <div className="flex flex-col md:flex-row gap-4 md:gap-5 mb-4 md:mb-0 justify-center items-center">
+          <div className="grid grid-cols-2 md:flex md:flex-row gap-4 md:gap-5 mb-4 md:mb-0 justify-center items-center px-2 md:px-0">
             <img
               src={group1}
               alt="Trading Chart"
-              className="w-full md:w-auto h-[250px] md:h-[350px] object-cover md:ml-8"
-              style={{ opacity: 0.9, maxWidth: '100%' }}
+              className="w-full md:w-auto h-[180px] md:h-[350px] object-contain md:object-cover md:ml-8"
+              style={{ opacity: 0.9 }}
             />
             <img
               src={group2}
               alt="Trading Chart"
-              className="w-full md:w-[273px] h-[250px] md:h-[350px] object-cover md:ml-48"
+              className="w-full md:w-[273px] h-[180px] md:h-[350px] object-contain md:object-cover md:ml-48"
               style={{ opacity: 0.9 }}
             />
+
             <img
               src={group3}
               alt="Trading Chart"
-              className="w-full md:w-auto h-[200px] md:h-[280px] object-cover md:ml-48 md:mt-8"
+              className="hidden md:block md:w-auto h-[180px] md:h-[280px] object-contain md:object-cover md:ml-48 md:mt-8"
               style={{ opacity: 0.9 }}
             />
           </div>
 
 
-          <div className="flex flex-col md:flex-row justify-center gap-4 md:gap-0 md:ml-20 items-center">
+          <div className="grid grid-cols-2 md:hidden gap-4 mb-4 justify-center items-center px-2">
+            <img
+              src={group3}
+              alt="Trading Chart"
+              className="w-full h-[180px] object-contain"
+              style={{ opacity: 0.9 }}
+            />
             <img
               src={group4}
               alt="Trading Chart"
-              className="w-full md:w-auto h-[250px] md:h-[368px] object-cover md:ml-60"
+              className="w-full h-[180px] object-contain"
+              style={{ opacity: 0.9 }}
+            />
+          </div>
+
+
+          <div className="flex md:hidden justify-center px-2">
+            <img
+              src={group5}
+              alt="Trading Chart"
+              className="w-1/2 h-[180px] object-contain"
+              style={{ opacity: 0.9 }}
+            />
+          </div>
+
+
+          <div className="hidden md:flex md:flex-row justify-center gap-4 md:gap-0 md:ml-20 items-center px-2 md:px-0">
+            <img
+              src={group4}
+              alt="Trading Chart"
+              className="w-full md:w-auto h-[180px] md:h-[368px] object-contain md:object-cover md:ml-60"
               style={{ opacity: 0.9 }}
             />
             <img
               src={group5}
               alt="Trading Chart"
-              className="w-full md:w-auto h-[250px] md:h-[368px] object-cover md:ml-36"
+              className="w-full md:w-auto h-[180px] md:h-[368px] object-contain md:object-cover md:ml-36"
               style={{ opacity: 0.9 }}
             />
           </div>
@@ -424,7 +450,7 @@ const MarketTrend = () => {
                 </div>
 
 
-                <div className="flex justify-start">
+                <div className="flex justify-center md:justify-start">
                   <button
                     className="px-6 md:px-8 py-2.5 md:py-3 rounded-full text-white font-semibold"
                     style={{ background: 'linear-gradient(45deg, #CB3CFF)' }}
@@ -439,7 +465,7 @@ const MarketTrend = () => {
 
 
         <div className="py-12 md:py-16 px-4 md:px-8" style={{
-          background: 'linear-gradient(100.51deg, #02081cff 7.82%, rgba(13, 13, 14, 0) 111.93%)',
+          background: 'linear-gradient(100.51deg, #0a1334ff 7.82%, rgba(13, 13, 14, 0) 111.93%)',
         }}>
           <div className="max-w-4xl mx-auto text-center">
 
